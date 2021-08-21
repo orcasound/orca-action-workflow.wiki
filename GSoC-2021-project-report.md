@@ -41,3 +41,4 @@ Finished/in progress/planned work can be tracked on the corresponding [board](ht
 - [Investigated](https://github.com/orcasound/orca-action-workflow/issues/20) using Sox for spectrogram creation
 - [Discovered](https://github.com/orcasound/orca-action-workflow/issues/23) some extra files in AWS buckets
 - [Contributed](https://github.com/ooipy/ooipy/pulls?q=is%3Apr+author%3AMolkree+) to the OOIPy package
+- Met lots of great people and had fun this summer 🎉
