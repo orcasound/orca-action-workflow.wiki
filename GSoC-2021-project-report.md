@@ -31,7 +31,7 @@ Finished/in progress/planned work can be tracked on the corresponding [board](ht
 
 - GitHub Action for OOI
 
-  Personal [test repository](https://github.com/Molkree/get-ooi-data). Docker Action acquiring data from OOI, basically a replica of existing workflow, input arguments: node, start, end time, output directory. [Example run](https://github.com/Molkree/get-ooi-data/actions/runs/1147614327).
+  [Repository](https://github.com/orcasound/get-ooi-data). Docker Action acquiring data from OOI, basically a replica of existing workflow, input arguments: node, start, end time, output directory. [Example run](https://github.com/orcasound/get-ooi-data/actions/runs/1156962692).
 
 ## Blog posts
   - [GitHub Actions for orcas, month #1](https://www.orcasound.net/2021/07/14/github-actions-for-orcas-month-1/)
