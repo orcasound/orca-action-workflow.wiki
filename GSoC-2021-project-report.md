@@ -1,4 +1,4 @@
-This repository was created as part of the Google Summer of Code project [Github Actions Workflows for Scheduled Algorithm Deployment](https://summerofcode.withgoogle.com/projects/#6046796926681088).
+This repository was created as part of the 2021 Google Summer of Code project [Github Actions Workflows for Scheduled Algorithm Deployment](https://summerofcode.withgoogle.com/projects/#6046796926681088).
 
 ## Code contributions
 Finished/in progress/planned work can be tracked on the corresponding [board](https://github.com/orcasound/orca-action-workflow/projects/1).
@@ -36,6 +36,7 @@ Finished/in progress/planned work can be tracked on the corresponding [board](ht
 ## Blog posts
   - [GitHub Actions for orcas, month #1](https://www.orcasound.net/2021/07/14/github-actions-for-orcas-month-1/)
   - [GitHub Actions for orcas, month #2](https://www.orcasound.net/2021/08/08/github-actions-for-orcas-month-2/)
+  - [GitHub Actions for orcas, month #3](https://www.orcasound.net/2021/09/14/github-actions-for-orcas-month-3/)
 
 ## Miscellaneous
 - [Investigated](https://github.com/orcasound/orca-action-workflow/issues/20) using Sox for spectrogram creation
